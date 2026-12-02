@@ -1,0 +1,5 @@
+<resources>
+    <string name="remote_click">Record remote click</string>
+    <string name="remote_up">Record remote upward gesture</string>
+    <string name="gesture_description">Run an explicitly requested tap or swipe inside the diagnostic test surface.</string>
+</resources>
