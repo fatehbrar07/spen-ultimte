@@ -1,5 +1,7 @@
 # S Pen Ultimate Diagnostic
 
+[Download the 0.5.2 preview APK](https://raw.githubusercontent.com/fatehbrar07/spen-ultimte/133228f4bbbd44a1affc32f1a2cd448a5285a80d/downloads/S-Pen-Ultimate-0.5.2-Preview.apk) · Android 14 or newer · 68 MB
+
 Phase 0 instrumentation for a stock Samsung Galaxy S24 Ultra. Open the app to see the platform build and a timestamped local trace. The public diagnostic needs no root, network permission, Samsung SDK binaries, or changes to Samsung services. Shizuku and the accessibility service are independently optional. Logs are held in memory and reset when the activity is recreated.
 
 - [Phase 4 quick notes](docs/phase-4.md)
